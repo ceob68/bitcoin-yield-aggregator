@@ -1,7 +1,7 @@
 {
     "targets": {
-        "perpforge": {
-            "outFile": "build/PerpForge.wasm"
+        "aggregator": {
+            "outFile": "build/YieldAggregator.wasm"
         }
     },
     "options": {

@@ -1,48 +1,31 @@
-# PerpForge ⚡
+# YieldForge — First Bitcoin L1 Yield Aggregator
 
-**The first perpetual futures protocol on Bitcoin Layer 1, powered by OP_NET.**
-
-## What is PerpForge?
-
-PerpForge brings the most powerful DeFi primitive — perpetual futures — to Bitcoin L1 for the first time. Trade BTC, MOTO, and PILL perps with up to 50× leverage using native BTC-margined collateral. No bridges. No wrapped tokens. Real Bitcoin.
-
-## Features
-
-- ⚡ **Perpetual Futures** — Long/Short with up to 50× leverage
-- 💎 **Multi-Token Collateral** — BTC, MOTO, PILL as margin
-- 📊 **vAMM Pricing** — Virtual AMM with fair price impact
-- 🔄 **Funding Rate** — Every 144 blocks (~1 day), balances OI
-- ⚠️ **Auto-Liquidation** — 5% margin threshold protection
-- 🏦 **LP Pool** — Earn ~12.4% APR from trading fees
-- 🛡️ **Zero Bad Debt** — Atomic revert protection for LPs
-- 💰 **0.10% Fee** — Open + close, distributed to LPs
-
-## Markets
-
-| Market | Type | Max Leverage |
-|--------|------|-------------|
-| BTC/USDT | Perpetual | 50× |
-| MOTO/USDT | OP_20 Perpetual | 50× |
-| PILL/USDT | OP_20 Perpetual | 50× |
-| ETH/USDT | Perpetual | 50× |
+The first ERC-4626 style yield aggregator deployed natively on Bitcoin L1 via OP_NET.
 
 ## Contract
-
 - **Network:** Bitcoin L1 (OP_NET)
-- **Address:** `opt1sqqwvzewmdwm6ech0lcd8zn5g2vz9j4spygg73dd0`
-- **Fee:** 0.10% open + 0.10% close
-- **Mainnet:** March 17, 2026
+- **Address:** `opt1sqr60xzphm8ckxe79xautg3l8wcdgrr9vty2dntgs`
+- **Hex:** `0x442f1c35149a83744044bfb13fe085af36ce802dab696cd4f566b1e428c33b67`
 
-## Frontend
+## Features
+- Multi-strategy vault: PerpForge LP + Yield Bonds + FlashLoan
+- Auto-compound yield harvesting
+- ERC-4626 share-based accounting
+- Dynamic rebalancing across strategies
+- 6.12% blended APY (8.2% / 5.4% / 3.8%)
+- 10% performance fee on yield
 
-Live at: https://bitcoin-perpforge.vercel.app
+## Strategies
+| Strategy | APY | Allocation |
+|---|---|---|
+| PerpForge LP | 8.20% | 40% |
+| Yield Bonds | 5.40% | 35% |
+| FlashLoan Pool | 3.80% | 25% |
+| **Blended Net** | **6.12%** | 100% |
 
-## Built With
+## Stack
+- Smart Contract: AssemblyScript compiled to WASM (OP_NET)
+- Runtime: @btc-vision/btc-runtime
+- Frontend: Vanilla HTML/CSS/JS
 
-- [OP_NET](https://opnet.org) — Bitcoin L1 smart contracts
-- AssemblyScript — Contract language (WASM)
-- Vanilla HTML/CSS/JS — Frontend (no framework)
-
-## License
-
-MIT © 2026 ceob68
+## Built for Vibecode Challenge Week 3 — OP_NET

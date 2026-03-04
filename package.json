@@ -1,5 +1,5 @@
 {
-  "name": "@btc-vision/op20",
+  "name": "bitcoin-yield-aggregator",
   "version": "0.0.1",
   "description": "OP_20 example smart contract",
   "main": "index.js",
@@ -15,7 +15,8 @@
     "test:ci": "asp --config as-pect.config.js --summary --no-logo",
     "build:tontine": "asc src/index.ts --target tontine --measure --uncheckedBehavior never",
     "build:bonds": "asc src/index.ts --target bonds --measure --uncheckedBehavior never",
-    "build:perpforge": "asc src/index.ts --target perpforge --measure --uncheckedBehavior never"
+    "build:perpforge": "asc src/index.ts --target perpforge --measure --uncheckedBehavior never",
+    "build:aggregator": "asc src/index.ts --target aggregator --measure --uncheckedBehavior never"
   },
   "author": "BlobMaster41",
   "license": "MIT",
